@@ -9,7 +9,7 @@ The goal of this dashboard is to identify bottlenecks in delivery times, monitor
 
 ## 🛠️ Tech Stack
 * **Database:** MySQL (Relational Schema Design, Data Cleaning, and Complex Queries)
-* **Visualization:** [Insert Tool: e.g., Power BI / Tableau / Excel]
+* **Visualization:** [Insert Tool: Power BI /Excel]
 * **Data Source:** Logistics shipment logs, driver performance records, and vehicle maintenance data.
 
 ---
@@ -54,11 +54,26 @@ Based on the data, the project suggests:
 
 ---
 
-## 📂 Project Structure
-```text
-├── Data/               # Raw and Cleaned Datasets
-├── SQL_Queries/        # MySQL scripts for data extraction & analysis
-├── Dashboards/         # Exported PDF/Images of the dashboard
-└── README.md           # Project Documentation
-```
+## 📂 DashBoards 
+
+**Starting Page **
+<img width="4679" height="2804" alt="SwiftRoute Projectd_page-0001" src="https://github.com/user-attachments/assets/8ed3de55-17b4-4bbe-ab65-440db32d52b9" />
+
+**Homepage**
+<img width="4679" height="2804" alt="SwiftRoute Projectd_page-0002" src="https://github.com/user-attachments/assets/e764b02c-3b70-4b86-af30-e0a7b393448c" />
+
+**Drivers Overview**
+<img width="4679" height="2804" alt="SwiftRoute Projectd_page-0003" src="https://github.com/user-attachments/assets/55131c51-8d2b-4938-afb0-587b05c7b734" />
+
+**Hub Overview**
+<img width="4679" height="2804" alt="SwiftRoute Projectd_page-0004" src="https://github.com/user-attachments/assets/8bd206c6-0ae9-432b-ae6d-9ba5d0eacd5c" />
+
+**Vehicle Overview**
+<img width="4679" height="2804" alt="SwiftRoute Projectd_page-0005" src="https://github.com/user-attachments/assets/6306b30b-8d2d-4429-8482-51e5a8a77ef4" />
+
+**Bussiness Insight**
+<img width="4679" height="2804" alt="SwiftRoute Projectd_page-0006" src="https://github.com/user-attachments/assets/ea9ed812-415f-4102-8263-7d520833b437" />
+
+
+
 
